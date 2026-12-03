@@ -1,3 +1,5 @@
 # Copper Linux website code
 
-Static source for <https://12hrformat.github.io/copperlinux-site/>.
+github pages: https://12hrformat.github.io/copperlinux-site/
+
+vercel site:

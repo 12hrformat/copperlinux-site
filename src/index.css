@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-graphite: #101116;
+  --color-obsidian: #090B10;
+  --color-slate-surface: #171921;
+  --color-slate-line: #262A35;
+  --color-copper: #D77942;
+  --color-copper-deep: #A85B36;
+  --color-copper-bright: #E58F5C;
+  --color-ivory: #F1E8DC;
+  --color-ivory-muted: #E6DAC8;
+  --color-ivory-line: #D2C5B2;
+  --color-verdigris: #54B6A6;
+  --color-verdigris-deep: #1E6F64;
+  --color-amber-signal: #F1BA55;
+  --color-amber-deep: #8C5A05;
+  --color-lavender: #A995D6;
+  --color-lavender-deep: #5B468E;
+  --color-steel: #89919D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #101116;
+    color: #F1E8DC;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, kbd, samp {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid #D77942;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle architectural drafting grid textures */
+.drafting-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(241, 232, 220, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(241, 232, 220, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.drafting-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(16, 17, 22, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 17, 22, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle machined surface divider */
+.copper-hairline {
+  background: linear-gradient(
+    to right,
+    rgba(215, 121, 66, 0.7),
+    rgba(84, 182, 166, 0.45),
+    rgba(137, 145, 157, 0.15)
+  );
+  height: 1px;
+}
+
+/* Editorial prose reading cadence */
+.editorial-prose p {
+  max-width: 68ch;
+  line-height: 1.72;
+}
+
+/* Restrained motion respecting user preferences */
+@keyframes settle-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-settle {
+  animation: settle-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .motion-settle,
+  .motion-settle * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Custom quiet scrollbar for code blocks and documentation rails */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(137, 145, 157, 0.3);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(215, 121, 66, 0.5);
+}

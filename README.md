@@ -1,6 +1,6 @@
 # Copper Linux Website
 
-The official website for Copper Linux, an independent Linux distribution built with a focus on privacy, security, user control, and a distinctive computing experience.
+The official website for Copper Linux, an independent Linux distribution built with a focus on **privacy**, security, user control, and a distinctive computing experience.
 
 This repository contains the source code for the Copper Linux website, including project information, features, documentation, and distribution updates.
 

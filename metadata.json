@@ -1,0 +1,6 @@
+{
+  "name": "Copper Linux",
+  "description": "Official website for Copper Linux, an independent open-source Linux distribution built from source with the Ingot package manager, XFCE and Niri desktop environments, technical documentation, and transparent public development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

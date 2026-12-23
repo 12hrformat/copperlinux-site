@@ -1,432 +1,66 @@
-<!DOCTYPE html>
-<html lang="en" class="dark copper-loading">
-<head>
-	<meta charset="UTF-8">
-	<meta name="google-site-verification" content="teNrco-weir6sKuunL_J3laDMPIehkwl9RhVqMcdzCM" />
-	<script>
-	/* Set the theme before first paint so there is no flash of the wrong theme. */
-	(function () {
-		var t;
-		try { t = localStorage.getItem('copper-theme'); } catch (e) { t = null; }
-		if (t !== 'light' && t !== 'dark') {
-			t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
-		}
-		document.documentElement.classList.toggle('dark', t === 'dark');
-	})();
-	</script>
-	<title>Copper Linux — Download the Copper Linux distro</title>
-	<meta name="description" content="Copper Linux is a small, fast, independent Linux distribution for daily use. Download Copper Linux pre-releases, browse the ingot package manager repo and get started.">
-	<meta name="keywords" content="Copper Linux, Copper Linux download, download Copper Linux, Copper Linux ISO, Copper distro, Copper OS, Linux distribution, ingot package manager, copper-ingot-repo, lightweight Linux, x86_64 Linux, independent Linux distro">
-	<meta name="author" content="12hrformat">
-	<meta name="application-name" content="Copper Linux">
-	<meta name="robots" content="index, follow, max-image-preview:large">
-	<meta name="googlebot" content="index, follow">
-	<link rel="canonical" href="https://12hrformat.github.io/copperlinux-site/">
-	<link rel="alternate" hreflang="en" href="https://12hrformat.github.io/copperlinux-site/">
-	<meta property="og:site_name" content="Copper Linux">
-	<meta property="og:locale" content="en_US">
-	<meta property="og:title" content="Copper Linux — a small, fast, independent Linux distro">
-	<meta property="og:description" content="Copper Linux is a desktop Linux distribution built by one maintainer and a few contributors. Download pre-releases and explore ingot, Copper's own package manager.">
-	<meta property="og:type" content="website">
-	<meta property="og:url" content="https://12hrformat.github.io/copperlinux-site/">
-	<meta property="og:image" content="https://12hrformat.github.io/copperlinux-site/og-image.png">
-	<meta property="og:image:width" content="1920">
-	<meta property="og:image:height" content="1080">
-	<meta property="og:image:alt" content="Copper Linux — an independent Linux distribution with the ingot package manager.">
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Copper Linux — a small, fast, independent Linux distro">
-	<meta name="twitter:description" content="Download Copper Linux pre-releases and explore ingot, Copper's own package manager.">
-	<meta name="twitter:image" content="https://12hrformat.github.io/copperlinux-site/og-image.png">
-	<link rel="image_src" href="https://12hrformat.github.io/copperlinux-site/og-image.png">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="theme-color" content="#0b0b0c">
-	<link rel="icon" type="image/png" href="favicon.png">
-	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copper Linux — Independent Linux Distribution</title>
+    <meta
+      name="description"
+      content="Explore Copper Linux, an independent open-source Linux distribution built from source with the Ingot package manager, XFCE and Niri desktop sessions, and open documentation."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Copper Linux" />
+    <meta property="og:title" content="Copper Linux — Independent Linux Distribution" />
+    <meta
+      property="og:description"
+      content="Explore Copper Linux, an independent open-source Linux distribution built from source with the Ingot package manager, XFCE and Niri desktop sessions, and open documentation."
+    />
+    <meta property="og:url" content="https://12hrformat.github.io/copperlinux-site/" />
+    <meta property="og:image" content="https://12hrformat.github.io/copperlinux-site/assets/aistudio/IMG_20261224_001610_9286d01a.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Copper Linux — Independent Linux Distribution" />
+    <meta
+      name="twitter:description"
+      content="An independent open-source Linux distribution built from source with the Ingot package manager and transparent public development."
+    />
+    <link rel="icon" type="image/jpeg" href="./assets/aistudio/IMG_20261224_001555_f64ca9fd.jpg" />
+    <link rel="apple-touch-icon" href="./assets/aistudio/IMG_20261224_001555_f64ca9fd.jpg" />
+    <link rel="canonical" href="https://12hrformat.github.io/copperlinux-site/" />
+    <meta name="theme-color" content="#101116" />
 
-	<!-- Structured data: helps search engines understand what this site is -->
-	<script type="application/ld+json">
-	{
-		"@context": "https://schema.org",
-		"@graph": [
-			{
-				"@type": "WebSite",
-				"@id": "https://12hrformat.github.io/copperlinux-site/#website",
-				"url": "https://12hrformat.github.io/copperlinux-site/",
-				"name": "Copper Linux",
-				"alternateName": "Copper",
-				"inLanguage": "en",
-				"publisher": { "@id": "https://12hrformat.github.io/copperlinux-site/#org" }
-			},
-			{
-				"@type": "Organization",
-				"@id": "https://12hrformat.github.io/copperlinux-site/#org",
-				"name": "Copper Linux",
-				"url": "https://12hrformat.github.io/copperlinux-site/",
-				"logo": "https://12hrformat.github.io/copperlinux-site/favicon.png",
-				"sameAs": [
-					"https://github.com/12hrformat/copperlinux",
-					"https://github.com/12hrformat/copper-ingot-repo",
-					"https://instagram.com/copperlinux"
-				]
-			},
-			{
-				"@type": "SoftwareApplication",
-				"@id": "https://12hrformat.github.io/copperlinux-site/#software",
-				"name": "Copper Linux",
-				"alternateName": ["Copper", "Copper Linux distro", "Copper Linux OS"],
-				"applicationCategory": "OperatingSystem",
-				"operatingSystem": "Linux",
-				"description": "Copper Linux is a small, fast Linux distribution for daily use, built by one maintainer with a few contributors. It ships with ingot, Copper's own package manager.",
-				"url": "https://12hrformat.github.io/copperlinux-site/",
-				"downloadUrl": "https://github.com/12hrformat/copperlinux/releases/latest",
-				"softwareVersion": "pre-release",
-				"author": { "@id": "https://12hrformat.github.io/copperlinux-site/#org" },
-				"offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-			},
-			{
-				"@type": "FAQPage",
-				"@id": "https://12hrformat.github.io/copperlinux-site/#faq",
-				"mainEntity": [
-					{
-						"@type": "Question",
-						"name": "What is Copper Linux?",
-						"acceptedAnswer": {
-							"@type": "Answer",
-							"text": "Copper Linux is a small, fast, independent Linux distribution for daily use. It is built by one maintainer with a few contributors and ships with ingot, Copper's own package manager."
-						}
-					},
-					{
-						"@type": "Question",
-						"name": "Where can I download Copper Linux?",
-						"acceptedAnswer": {
-							"@type": "Answer",
-							"text": "Copper Linux pre-releases are published on GitHub. Use the latest release link on this site to download the newest Copper Linux ISO."
-						}
-					},
-					{
-						"@type": "Question",
-						"name": "What is ingot?",
-						"acceptedAnswer": {
-							"@type": "Answer",
-							"text": "ingot is Copper Linux's own package manager. Its repository holds packaged tools, desktop apps, network utilities, libraries and fonts that can be installed on Copper Linux."
-						}
-					},
-					{
-						"@type": "Question",
-						"name": "Is Copper Linux free?",
-						"acceptedAnswer": {
-							"@type": "Answer",
-							"text": "Yes. Copper Linux is open source and free to download, use, modify and contribute to."
-						}
-					},
-					{
-						"@type": "Question",
-						"name": "Who makes Copper Linux?",
-						"acceptedAnswer": {
-							"@type": "Answer",
-							"text": "Copper Linux is built by one maintainer, 12hrformat, with help from a few contributors."
-						}
-					}
-				]
-			}
-		]
-	}
-	</script>
+    <!-- Distinctive 2+1 font pairing: Bricolage Grotesque (display), Public Sans (body), IBM Plex Mono (code/tabular) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
 
-	<link href="css/bootstrap.css" rel="stylesheet">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-	<link href="css/copper.css?v=15" rel="stylesheet">
-	<link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-
-	<noscript><style>html.copper-loading .copper-loader{display:none!important}html.copper-loading body{overflow:auto!important}</style></noscript>
-	<style id="copper-loader-critical">
-	html.copper-loading, html.copper-loading body { height: 100%; }
-	html.copper-loading body { overflow: hidden !important; }
-	.copper-loader { position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 32px; background: #000; color: #f5f1ec; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-align: center; transition: opacity .55s ease, visibility .55s ease; }
-	.copper-loader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
-	.copper-loader-mark { width: 104px; height: 104px; display: grid; place-items: center; border: 1px solid #5d2f12; color: #c67c46; font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 48px; font-weight: 600; letter-spacing: -.06em; }
-	.copper-loader-title { margin: 0; font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12px; letter-spacing: .02em; color: #e79a58; }
-	.copper-loader-copy { margin: 0; max-width: 460px; font-size: 13px; line-height: 1.7; color: #b7aa9d; }
-	.copper-loader-track { width: min(78vw, 420px); height: 2px; background: #2a1a10; overflow: hidden; }
-	.copper-loader-bar { display: block; height: 100%; width: 0; background: #e79a58; transition: width .28s ease; }
-	.copper-loader-percent { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: #8f7a68; }
-	@media (prefers-reduced-motion: reduce) { .copper-loader, .copper-loader-bar { transition: none; } }
-	</style>
-	<script>
-	(function () {
-		var root = document.documentElement;
-		root.classList.add('copper-loading');
-
-		var started = Date.now();
-		var lastPct = 0;
-		var ticker = null;
-		var bar = null, percent = null, loader = null;
-		var state = { dom: false, video: false, videoRatio: 0, fetchTotal: 0, fetchDone: 0, pending: 0, lastFetch: 0, done: false };
-
-		function grab() {
-			loader = document.getElementById('copper-loader');
-			bar = document.getElementById('copper-loader-bar');
-			percent = document.getElementById('copper-loader-percent');
-		}
-
-		function target() {
-			var p = 0;
-			p += state.dom ? 18 : 0;
-			p += 52 * (state.video ? 1 : state.videoRatio);
-			if (state.fetchTotal) p += 30 * (state.fetchDone / state.fetchTotal);
-			else if (state.dom) p += 30;
-			return Math.min(96, Math.round(p));
-		}
-
-		function paint() {
-			var p = state.done ? 100 : Math.max(lastPct, target());
-			lastPct = p;
-			if (bar) bar.style.width = p + '%';
-			if (percent) percent.textContent = p + '%';
-		}
-
-		function ready() {
-			if (state.done || !state.dom || !state.video || state.pending > 0) return false;
-			if (state.fetchTotal && Date.now() - state.lastFetch < 350) return false;
-			return true;
-		}
-
-		function check() {
-			paint();
-			if (ready() || Date.now() - started > 10000) finish();
-		}
-
-		function finish() {
-			if (state.done) return;
-			state.done = true;
-			if (ticker) { clearInterval(ticker); ticker = null; }
-			lastPct = 100;
-			paint();
-			setTimeout(function () {
-				root.classList.remove('copper-loading');
-				if (loader) loader.classList.add('is-done');
-				setTimeout(function () {
-					if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
-				}, 700);
-			}, 220);
-		}
-
-		function track(promise) {
-			if (!promise || typeof promise.then !== 'function') return;
-			state.fetchTotal++;
-			state.pending++;
-			state.lastFetch = Date.now();
-			function settle() {
-				state.fetchDone++;
-				state.pending = Math.max(0, state.pending - 1);
-				state.lastFetch = Date.now();
-				check();
-			}
-			promise.then(settle, settle);
-			paint();
-		}
-
-		var realFetch = window.fetch;
-		if (realFetch) {
-			window.fetch = function () {
-				var p = realFetch.apply(this, arguments);
-				track(p);
-				return p;
-			};
-		}
-
-		function watchVideo() {
-			var v = document.querySelector('.hero-video');
-			if (v) { videoReady(v); return; }
-			if (typeof MutationObserver === 'undefined') {
-				setTimeout(function () { state.video = true; check(); }, 2000);
-				return;
-			}
-			var obs = new MutationObserver(function () {
-				var found = document.querySelector('.hero-video');
-				if (found) { obs.disconnect(); videoReady(found); }
-			});
-			obs.observe(document.documentElement, { childList: true, subtree: true });
-			setTimeout(function () {
-				if (!state.video) { obs.disconnect(); state.video = true; check(); }
-			}, 2500);
-		}
-
-		function videoReady(v) {
-			if (state.video) return;
-			function ratio() {
-				try {
-					if (!v.duration || !isFinite(v.duration)) return v.readyState >= 2 ? 0.8 : 0.05;
-					if (v.buffered && v.buffered.length) return Math.min(1, v.buffered.end(v.buffered.length - 1) / v.duration);
-					return v.readyState >= 2 ? 0.35 : 0.05;
-				} catch (e) { return v.readyState >= 2 ? 0.8 : 0.05; }
-			}
-			function tick() {
-				state.videoRatio = Math.max(state.videoRatio, ratio());
-				paint();
-				if (v.readyState >= 3 || state.videoRatio >= 0.85) done();
-			}
-			function done() {
-				if (state.video) return;
-				state.video = true;
-				state.videoRatio = 1;
-				check();
-			}
-			['progress', 'loadeddata', 'canplay', 'loadedmetadata'].forEach(function (evt) { v.addEventListener(evt, tick); });
-			v.addEventListener('canplaythrough', done);
-			v.addEventListener('error', done);
-			tick();
-			setTimeout(function () {
-				if (!state.video) { state.videoRatio = Math.max(state.videoRatio, 0.8); done(); }
-			}, 6000);
-		}
-
-		function domReady() {
-			grab();
-			watchVideo();
-			setTimeout(function () {
-				if (!state.dom) { state.dom = true; check(); }
-			}, 3000);
-		}
-
-		if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', domReady);
-		else domReady();
-		window.addEventListener('load', function () { state.dom = true; check(); });
-		ticker = setInterval(check, 250);
-	})();
-	</script>
-</head>
-<body>
-	<div id="copper-loader" class="copper-loader" role="status" aria-live="polite">
-		<div class="copper-loader-mark" aria-hidden="true">Cu</div>
-		<p class="copper-loader-title">Copper Linux</p>
-		<p class="copper-loader-copy">Please wait — assets are loading. This can take time depending on your internet.</p>
-		<div class="copper-loader-track" aria-hidden="true"><span id="copper-loader-bar" class="copper-loader-bar"></span></div>
-		<p class="copper-loader-percent" id="copper-loader-percent">0%</p>
-	</div>
-
-	<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-	<nav class="navbar navbar-inverse navbar-copper navbar-fixed-top">
-		<div class="container">
-			<div class="navbar-header">
-				<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav-collapse" aria-label="Toggle navigation">
-					<span class="sr-only">Toggle navigation</span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</button>
-				<a class="cl-logo_link" href="#/" aria-label="Copper Linux home">
-					<span class="cl-logo">Cu</span>
-					<span class="cl-wordmark">Copper Linux</span>
-				</a>
-			</div>
-			<div class="collapse navbar-collapse cl-menu" id="main-nav-collapse">
-				<ul class="nav navbar-nav navbar-right">
-					<li id="nav-home"><a href="#/">Home</a></li>
-					<li id="nav-daily"><a href="#/daily-driving">Copper</a></li>
-					<li id="nav-ingot"><a href="#/ingot">ingot</a></li>
-					<li id="nav-docs" class="dropdown">
-						<a href="#/docs" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Docs <span class="caret"></span></a>
-						<ul class="dropdown-menu">
-							<li id="nav-docs-home"><a href="#/docs">Overview</a></li>
-							<li id="nav-docs-copper"><a href="#/docs/copper">Copper Linux</a></li>
-							<li id="nav-docs-ingot"><a href="#/docs/ingot">ingot</a></li>
-							<li role="separator" class="divider"></li>
-							<li id="nav-bugs"><a href="#/bugs">Bug tracker</a></li>
-						</ul>
-					</li>
-					<li id="nav-downloads"><a href="#/downloads">Download</a></li>
-					<li id="nav-contributions"><a href="#/contributions">Contribute</a></li>
-					<li id="nav-contributors"><a href="#/contributors">Team</a></li>
-					<li id="nav-track"><a href="#/track">Track</a></li>
-					<li id="nav-theme"><a href="#" id="theme-toggle" role="button" title="Switch to light theme" aria-label="Switch to light theme"><i class="fas fa-sun" id="theme-icon" aria-hidden="true"></i></a></li>
-					<li id="nav-github"><a href="https://github.com/12hrformat/copperlinux" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
-
-	<!-- Crawler-friendly, JS-independent copy. Replaced by the app on load. -->
-	<main id="app">
-		<div class="static-page container">
-			<header class="static-hero">
-				<p class="static-kicker">Independent Linux distribution &middot; x86_64</p>
-				<h1>Copper Linux</h1>
-				<p class="static-lead">Copper Linux is a small, fast Linux distribution for daily use, built by one maintainer with a few contributors. It ships with <a href="#/ingot">ingot</a>, Copper's own package manager.</p>
-				<p><a class="static-cta" href="https://github.com/12hrformat/copperlinux/actions/runs/46152102633/artifacts/15265369635">Download Copper Linux pre-release</a></p>
-			</header>
-
-			<section>
-				<h2>What is Copper Linux?</h2>
-				<p>Copper Linux is an independent, open source Linux distribution for web, code, school and everyday work. The desktop is ready to use, Ethernet works out of the box, and packages are installed with ingot — a package manager written for Copper.</p>
-				<p>Copper Linux pre-releases are published on <a href="https://github.com/12hrformat/copperlinux/releases">GitHub</a>. There is no stable ISO yet; the releases are meant for testing in a VM or on real hardware.</p>
-			</section>
-
-			<section>
-				<h2>ingot package manager</h2>
-				<p>ingot is Copper Linux's own package manager. Its <a href="https://github.com/12hrformat/copper-ingot-repo">copper-ingot-repo</a> holds packaged tools, desktop apps, network utilities, libraries and fonts. Browse every package in the site's <a href="#/ingot">ingot section</a>.</p>
-			</section>
-
-			<section>
-				<h2>Download Copper Linux</h2>
-				<p>Get the newest <a href="https://github.com/12hrformat/copperlinux/releases/latest">Copper Linux pre-release</a>, or see <a href="https://github.com/12hrformat/copperlinux/releases">all releases</a>. Attach the ISO to a VM with at least 2&nbsp;GB of RAM and boot from it — nothing is installed unless you choose to install it.</p>
-			</section>
-
-			<section>
-				<h2>Frequently asked questions</h2>
-				<h3>What is Copper Linux?</h3>
-				<p>Copper Linux is a small, fast, independent Linux distribution for daily use. It is built by one maintainer with a few contributors and ships with ingot, Copper's own package manager.</p>
-				<h3>Where can I download Copper Linux?</h3>
-				<p>Copper Linux pre-releases are published on GitHub. Use the latest release link on this site to download the newest Copper Linux ISO.</p>
-				<h3>What is ingot?</h3>
-				<p>ingot is Copper Linux's own package manager. Its repository holds packaged tools, desktop apps, network utilities, libraries and fonts that can be installed on Copper Linux.</p>
-				<h3>Is Copper Linux free?</h3>
-				<p>Yes. Copper Linux is open source and free to download, use, modify and contribute to.</p>
-				<h3>Who makes Copper Linux?</h3>
-				<p>Copper Linux is built by one maintainer, 12hrformat, with help from a few contributors.</p>
-			</section>
-
-			<p class="static-links">
-				<a href="#/daily-driving">Copper — daily driving</a> &middot;
-				<a href="#/ingot">ingot packages</a> &middot;
-				<a href="#/docs">Documentation</a> &middot;
-				<a href="#/docs/copper">Copper guide</a> &middot;
-				<a href="#/docs/ingot">ingot guide</a> &middot;
-				<a href="#/bugs">Bug tracker</a> &middot;
-				<a href="#/downloads">Downloads</a> &middot;
-				<a href="#/contributions">Contribute</a> &middot;
-				<a href="#/contributors">Team</a> &middot;
-				<a href="https://github.com/12hrformat/copperlinux">Copper Linux on GitHub</a>
-			</p>
-		</div>
-	</main>
-
-	<footer class="cl-footer">
-		<div class="container">
-			<div class="row cl-footer-top">
-				<div class="col-md-6 cl-footer-brand">
-					<span class="cl-footer-monogram">Cu</span>
-					<span class="cl-footer-name">COPPER LINUX</span>
-					<p class="cl-footer-tagline">Fast &middot; Minimal &middot; Independent. Built by one maintainer, with a few contributors.</p>
-				</div>
-				<div class="col-md-6 cl-footer-social">
-					<a href="https://github.com/12hrformat/copperlinux" title="Copper Linux on GitHub" target="_blank" rel="noopener"><i class="fab fa-github fa-lg" aria-hidden="true"></i></a>
-					<a href="https://github.com/12hrformat/copper-ingot-repo" title="copper-ingot-repo on GitHub" target="_blank" rel="noopener"><i class="fas fa-box fa-lg" aria-hidden="true"></i></a>
-					<a href="https://instagram.com/copperlinux" title="Copper Linux on Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram fa-lg" aria-hidden="true"></i></a>
-					<p class="cl-footer-handles"><a href="https://instagram.com/copperlinux" target="_blank" rel="noopener">@copperlinux</a> &middot; <a href="https://github.com/12hrformat/copperlinux" target="_blank" rel="noopener">github.com/12hrformat/copperlinux</a></p>
-				</div>
-			</div>
-			<div class="cl-footer-bottom">
-				<span>Copper Linux</span><span>2026</span><span>Open source &middot; x86_64</span><span><a href="#/docs">Docs</a> &middot; <a href="#/docs/copper">Copper</a> &middot; <a href="#/docs/ingot">ingot</a> &middot; <a href="#/bugs">Bugs</a></span><span>Pre-releases out now</span>
-			</div>
-		</div>
-	</footer>
-
-	<script type="text/javascript" src="js/jquery.js"></script>
-	<script type="text/javascript" src="js/bootstrap.min.js"></script>
-	<script type="text/javascript" src="app.js?v=14"></script>
-</body>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Copper Linux",
+        "applicationCategory": "OperatingSystem",
+        "operatingSystem": "Linux (x86_64)",
+        "url": "https://12hrformat.github.io/copperlinux-site/",
+        "codeRepository": "https://github.com/12hrformat/copperlinux",
+        "description": "An independent open-source Linux distribution built from source featuring the Ingot package manager and XFCE and Niri desktop options.",
+        "author": {
+          "@type": "Person",
+          "name": "12hrformat",
+          "url": "https://github.com/12hrformat"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#101116] text-[#F1E8DC] antialiased selection:bg-[#D77942]/30 selection:text-[#F1E8DC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
